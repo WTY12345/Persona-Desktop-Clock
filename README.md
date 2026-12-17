@@ -1,10 +1,10 @@
 <div align="center">
 
-# 女神异闻录桌面时钟v1.0版
+# 女神异闻录桌面时钟
 
 **P3 的深海蓝、P4 的电视黄、P5 的预告红。把喜欢的小队放在桌面上。**
 
-[**下载 Windows 版安装包 ↓**](https://github.com/WTY12345/Persona-Desktop-Clock/releases/download/v1.0/PersonaClock-v1.0-Setup-x64.exe)　·　[版本说明与文件校验](https://github.com/WTY12345/Persona-Desktop-Clock/releases/tag/v1.0)　·　[动态预览](preview/desktop.gif)
+[**下载最新版 ↓**](https://github.com/WTY12345/Persona-Desktop-Clock/releases/latest)　·　[全部版本与更新记录](https://github.com/WTY12345/Persona-Desktop-Clock/releases)　·　[动态预览](preview/desktop.gif)
 
 Windows 10（1809 及以上）/ 11　·　x64　·　简体中文
 
@@ -12,10 +12,24 @@ Windows 10（1809 及以上）/ 11　·　x64　·　简体中文
 
 </div>
 
-## 第一次打开
+## v1.1　控制台换肤与桌面歌词控制条
 
-1. 点上方下载链接，运行 **PersonaClock-v1.0-Setup-x64.exe**，点击「立即安装」。只需一个文件，已包含运行环境和角色资源。
-2. 安装完成后会自动打开控制台。桌面和开始菜单都会生成「女神异闻录桌面时钟v1.0版」图标。
+[**下载 v1.1 安装包 · Windows x64**](https://github.com/WTY12345/Persona-Desktop-Clock/releases/download/v1.1/PersonaClock-v1.1-Setup-x64.exe)　·　[v1.1 更新说明与校验文件](https://github.com/WTY12345/Persona-Desktop-Clock/releases/tag/v1.1)　·　[v1.0 首发版](https://github.com/WTY12345/Persona-Desktop-Clock/releases/tag/v1.0)
+
+在 **桌面与服务 → 控制台风格** 选择「跟随表盘」，也可以给控制台单独选一套主题。
+
+| P3 · 深海碎光 | P4 · 黄金频道 | P5 · 绯红预告 |
+| :---: | :---: | :---: |
+| ![P3 控制台](preview/v1.1/p3.png) | ![P4 控制台](preview/v1.1/p4.png) | ![P5 控制台](preview/v1.1/p5.png) |
+
+在 **音乐与歌词** 开启「桌面歌词」，播放时把鼠标移到歌词上即可切歌、暂停、拖动进度或调节音量。点击图钉让控制条常驻。如果设置了「锁定穿透」，请先到歌词设置中解锁。
+
+![三种主题下的桌面歌词和播放控制条](preview/v1.1/lyrics.png)
+
+## 安装与升级
+
+1. 在发布页下载文件名以 **Setup-x64.exe** 结尾的安装包。只需一个文件，已包含运行环境和角色资源。
+2. 升级前，右键时钟选择「退出时钟」。双击安装包，点击「立即安装」。安装后会沿用本机配置，创建桌面和开始菜单图标，并自动打开控制台。
 3. 在「表盘设计」点「一键设计」，选好人物和氛围，挑一款喜欢的版式，再点「应用到桌面」。
 
 > 此版本未进行代码签名，Windows 可能显示未知发布者。请从本仓库的 Releases 下载，并使用发布页上的 SHA-256 校验文件。GitHub 自动生成的 Source code 压缩包只含本页说明和预览图。
